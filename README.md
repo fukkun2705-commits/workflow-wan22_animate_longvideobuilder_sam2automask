@@ -1,0 +1,2 @@
+# workflow-wan22_animate_longvideobuilder_sam2automask
+workflow-wan22_animate_longvideobuilder_sam2automask
